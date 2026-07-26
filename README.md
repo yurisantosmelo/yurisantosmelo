@@ -1,6 +1,6 @@
 <h2 align="left">Hey, Yuri Melo (El Yosemite)</h2>
 
-Yes, I am building oepn source projects on GitHub. In fact, I’ve been doing this since **January 01th, 2013** on GitHub; however I've ever already been doing before it. That's when I made my first commit. Since then **I pushed a lot of commits** 🤯. I am proud to be part of the work of millions of developers, companies and robots across the solar system 🪐.
+Yes, I am building open source projects on GitHub. In fact, I’ve been doing it since **January 1th, 2013** on GitHub; however I've ever already been doing before it. That's when I made my first commit. Since then **I pushed a lot of commits** 🤯. I am proud to be part of the work of millions of developers, companies and robots across the solar system 🪐.
 
 ## About Me
 - Staff Software Engineer with a strong focus on **Software Architecture** and **Distributed Systems**
