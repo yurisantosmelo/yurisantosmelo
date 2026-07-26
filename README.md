@@ -1,16 +1,15 @@
 <h2 align="left">Hey, Yuri Melo (El Yosemite)</h2>
 
-> *Driven by faith and an insatiable curiosity, I have built elegant software solutions, push physical boundaries at the gym, and bridge cultures through languages—currently learning French. Fueled by coffee, inspired by great books and the bible, and guided by purpose: to grow continuously and create lasting impact through technology.*
+Yes, I am building oepn source projects on GitHub. In fact, I’ve been doing this since **January 01th, 2013** on GitHub; however I've ever already been doing before it. That's when I made my first commit. Since then **I pushed a lot of commits** 🤯. I am proud to be part of the work of millions of developers, companies and robots across the solar system 🪐.
 
 ## About Me
 - Staff Software Engineer with a strong focus on **Software Architecture** and **Distributed Systems**
 - Technical Writer to **[Averin Newsletter](https://yurimelo.substack.com/)**.
 - Experienced `.NET C#`, `TypeScript`, `Python` and other languages
-- Currently contributing to **[UltraSpeedBus](https://github.com/elyosemite/UltraSpeedBus)**
+- Currently contributing to **[GitBeholder](https://github.com/elyosemite/GitBeholder)**
 - Always learning — right now exploring `Go` & `Rust`
 - Happy to discuss: software design, systems architecture, programming languages, and all things computing  
-- Reach me on **[LinkedIn](https://www.linkedin.com/in/yuridsm/)**
-- Follow me on **[X](https://x.com/theyurimelo)**
+- Reach me on **[LinkedIn](https://www.linkedin.com/in/yuridsm/)*
 - Level up your as a software engineer **[Joining to Averin on Discord](https://discord.gg/nMAdUfcSKc)**
 - Fun fact: Coffee is my favorite debugging tool
 ---
@@ -40,8 +39,3 @@
 - I thrive at the intersection of **theory and practice**: applying solid principles to real-world engineering problems.  
 - Deeply inspired by **system thinking**, **scalability challenges**, and the **art of writing maintainable code**.  
 - I believe great software comes from collaboration, curiosity, and craftsmanship.
-
-
-
-
-
