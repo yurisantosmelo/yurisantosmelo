@@ -1,17 +1,4 @@
-<h2 align="left">Hey, Yuri Melo (El Yosemite)</h2>
-
-Yes, I am building open source projects on GitHub. In fact, I’ve been doing it since **January 1th, 2013** on GitHub; however I've ever already been doing before it. That's when I made my first commit. Since then **I pushed a lot of commits** 🤯. I am proud to be part of the work of millions of developers, companies and robots across the solar system 🪐.
-
-## About Me
-- Staff Software Engineer with a strong focus on **Software Architecture** and **Distributed Systems**
-- Technical Writer to **[Averin Newsletter](https://yurimelo.substack.com/)**.
-- Experienced `.NET C#`, `TypeScript`, `Python` and other languages
-- Currently contributing to **[GitBeholder](https://github.com/elyosemite/GitBeholder)**
-- Always learning — right now exploring `Go` & `Rust`
-- Happy to discuss: software design, systems architecture, programming languages, and all things computing  
-- Reach me on **[LinkedIn](https://www.linkedin.com/in/yuridsm/)*
-- Level up your as a software engineer **[Joining to Averin on Discord](https://discord.gg/nMAdUfcSKc)**
-- Fun fact: Coffee is my favorite debugging tool
+Founder of EpitulaMail. Creator of OpenBoard.
 ---
 
 # Reading Recommendations for you
